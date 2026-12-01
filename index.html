@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event RSVP Manager</title>
+<style>
+body{font-family:Arial;background:#fdf2f8;padding:25px}
+main{max-width:480px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#be185d;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#fce7f3;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Event RSVP Manager</h1>
+<input id="name" placeholder="Guest name">
+<select id="status">
+<option value="Going">Going</option>
+<option value="Maybe">Maybe</option>
+<option value="Not Going">Not Going</option>
+</select>
+<button id="add">Add Guest</button>
+<h3 id="summary">Total Guests: 0</h3>
+<ul id="list"></ul>
+</main>
+<script>
+const nameInput=document.getElementById("name");
+const statusInput=document.getElementById("status");
+const list=document.getElementById("list");
+const summary=document.getElementById("summary");
+let guests=[];
+
+function render(){
+list.innerHTML="";
+guests.forEach((guest,index)=>{
+const li=document.createElement("li");
+li.textContent=guest.name+" — "+guest.status+" ";
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+guests.splice(index,1);
+render();
+};
+li.append(del);
+list.append(li);
+});
+const going=guests.filter(g=>g.status==="Going").length;
+const maybe=guests.filter(g=>g.status==="Maybe").length;
+summary.textContent=
+"Total: "+guests.length+
+" | Going: "+going+
+" | Maybe: "+maybe;
+}
+document.getElementById("add").onclick=()=>{
+const name=nameInput.value.trim();
+if(!name)return;
+guests.push({name,status:statusInput.value});
+nameInput.value="";
+render();
+};
+render();
+</script>
+</main>
+</body>
+</html>
