@@ -1,1 +1,12 @@
-# event-rsvp-manager
+# Event RSVP Manager
+
+A simple tool for managing event responses.
+
+## Features
+- Add event details
+- Record guest responses
+- Track attendance
+- Organize guest lists
+
+## Purpose
+To make event planning easier.
