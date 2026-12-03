@@ -10,3 +10,5 @@ A simple tool for managing event responses.
 
 ## Purpose
 To make event planning easier.
+## Usage
+Add event information and organize guest responses in one place.
