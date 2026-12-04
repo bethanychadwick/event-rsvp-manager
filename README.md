@@ -12,3 +12,5 @@ A simple tool for managing event responses.
 To make event planning easier.
 ## Usage
 Add event information and organize guest responses in one place.
+## Example
+Record attendance responses for a birthday party.
