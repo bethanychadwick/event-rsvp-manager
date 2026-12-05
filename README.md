@@ -14,3 +14,5 @@ To make event planning easier.
 Add event information and organize guest responses in one place.
 ## Example
 Record attendance responses for a birthday party.
+## Project Goals
+Improve event attendance and guest response management.
