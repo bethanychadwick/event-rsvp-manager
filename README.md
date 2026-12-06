@@ -16,3 +16,6 @@ Add event information and organize guest responses in one place.
 Record attendance responses for a birthday party.
 ## Project Goals
 Improve event attendance and guest response management.
+## Key Benefits
+- Organized guest responses
+- Easier attendance management
