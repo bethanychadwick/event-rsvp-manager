@@ -19,3 +19,5 @@ Improve event attendance and guest response management.
 ## Key Benefits
 - Organized guest responses
 - Easier attendance management
+## Future Improvements
+- Add guest attendance summaries.
