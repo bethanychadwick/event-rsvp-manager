@@ -21,3 +21,5 @@ Improve event attendance and guest response management.
 - Easier attendance management
 ## Future Improvements
 - Add guest attendance summaries.
+## Usage Tips
+Update guest responses whenever attendance plans change.
