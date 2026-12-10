@@ -23,3 +23,5 @@ Improve event attendance and guest response management.
 - Add guest attendance summaries.
 ## Usage Tips
 Update guest responses whenever attendance plans change.
+## Testing Checklist
+- [ ] Check guest attendance status updates.
